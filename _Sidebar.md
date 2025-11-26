@@ -5,7 +5,7 @@
 
 <details open>
 <summary><strong>📄 명세서</strong></summary>
-
+[플로우 차트](https://github.com/team-destiny/destiny/wiki/플로우-차트)
 </details>
 
 <details open>
