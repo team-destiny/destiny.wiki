@@ -1,12 +1,11 @@
 <details open>
 <summary><strong>💻 프로젝트 소개</strong></summary>
-
+<a href="https://github.com/team-destiny/destiny/wiki/플로우-차트">🔁 플로우 차트</a>
+<br>
 </details>
 
 <details open>
 <summary><strong>📄 명세서</strong></summary>
-<a href="https://github.com/team-destiny/destiny/wiki/플로우-차트">🔁 플로우 차트</a>
-<br>
 <a href="https://www.notion.so/teamsparta/2b52dc3ef5148089844ef67c20734a0f">💳 결제 명세서</a>
 <br>
 <a href="https://www.notion.so/teamsparta/2b52dc3ef51480fc84e2d1ff2dbc6343">🏷️ 쿠폰 명세서</a>
