@@ -13,13 +13,13 @@
 <br>
 <a href="https://www.notion.so/teamsparta/2b52dc3ef51480fc832ed40c949d34ab">👤 회원 명세서</a>
 <br>
-<a href="">🧺 장바구니</a>
+<a href="">🧺 장바구니 명세서</a>
 <br>
-<a href="">🔔 알림</a>
+<a href="">🔔 알림 명세서</a>
 <br>
-<a href="">🛍️ 상품</a>
+<a href="">🛍️ 상품 명세서</a>
 <br>
-<a href="">📦 재고</a>
+<a href="">📦 재고 명세서</a>
 <br>
 </details>
 
