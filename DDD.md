@@ -42,7 +42,7 @@ aggregate root : 묶음의 대표 객체 (애그리거트의 진입점 역할을
 
 <img width="1161" height="821" alt="스크린샷 2025-11-27 오후 7 58 06" src="https://github.com/user-attachments/assets/c4d24018-b9c9-4eb9-81e9-567d17ba2683" />
 
-<img width="1075" height="791" alt="스크린샷 2025-11-27 오후 8 06 00" src="https://github.com/user-attachments/assets/c887fbc6-3ea9-4c77-832b-04c9c633ff22" />
+<img width="600" height="491" alt="스크린샷 2025-11-27 오후 8 06 00" src="https://github.com/user-attachments/assets/c887fbc6-3ea9-4c77-832b-04c9c633ff22" />
 
 컨트롤러가 서비스를 임포트하고
 
