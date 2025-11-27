@@ -7,11 +7,11 @@
 <summary><strong>📄 명세서</strong></summary>
 <a href="https://github.com/team-destiny/destiny/wiki/플로우-차트">🔁 플로우 차트</a>
 <br>
-<a href="https://www.notion.so/teamsparta/2b52dc3ef5148089844ef67c20734a0f">💳 결제</a>
+<a href="https://www.notion.so/teamsparta/2b52dc3ef5148089844ef67c20734a0f">💳 결제 명세서</a>
 <br>
-<a href="https://www.notion.so/teamsparta/2b52dc3ef51480fc84e2d1ff2dbc6343">🏷️ 쿠폰</a>
+<a href="https://www.notion.so/teamsparta/2b52dc3ef51480fc84e2d1ff2dbc6343">🏷️ 쿠폰 명세서</a>
 <br>
-<a href="https://www.notion.so/teamsparta/2b52dc3ef51480fc832ed40c949d34ab">👤 회원</a>
+<a href="https://www.notion.so/teamsparta/2b52dc3ef51480fc832ed40c949d34ab">👤 회원 명세서</a>
 <br>
 <a href="">🧺 장바구니</a>
 <br>
