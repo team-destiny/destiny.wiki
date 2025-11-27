@@ -6,6 +6,21 @@
 <details open>
 <summary><strong>📄 명세서</strong></summary>
 <a href="https://github.com/team-destiny/destiny/wiki/플로우-차트">🔁 플로우 차트</a>
+<br>
+<a href="https://www.notion.so/teamsparta/2b52dc3ef5148089844ef67c20734a0f">💳 결제</a>
+<br>
+<a href="https://www.notion.so/teamsparta/2b52dc3ef51480fc84e2d1ff2dbc6343">🏷️ 쿠폰</a>
+<br>
+<a href="https://www.notion.so/teamsparta/2b52dc3ef51480fc832ed40c949d34ab">👤 회원</a>
+<br>
+<a href="">🧺 장바구니</a>
+<br>
+<a href="">🔔 알림</a>
+<br>
+<a href="">🛍️ 상품</a>
+<br>
+<a href="">📦 재고</a>
+<br>
 </details>
 
 <details open>
