@@ -28,3 +28,7 @@
 <br>
 <a href="https://github.com/team-destiny/destiny/wiki/DDD">도메인 주도 설계</a>
 </details>
+
+<details open>
+<summary><strong>🚨 트러블 슈팅</strong></summary>
+</details>
